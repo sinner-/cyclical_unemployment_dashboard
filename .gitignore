@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Local ABS source workbooks
+*.xlsx
+*.xls
+
+# Generated analysis artifacts
+employment_cyclicality_sector_scores.csv
+employment_cyclicality_recession_episodes.csv
+employment_cyclicality_sector_episode_details.csv
+employment_cyclicality_selection.json
+
+# Generated dashboards and visual QA captures
+*.html
+employment_cyclicality*.png
